@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-secondary": "#3c2f00",
+          "on-secondary-container": "#342800",
+          "source-cyan": "#011C28",
+          "on-secondary-fixed-variant": "#574500",
+          "error": "#ffb4ab",
+          "surface-container": "#142225",
+          "tertiary-fixed-dim": "#f3bc87",
+          "outline": "#8a9295",
+          "on-tertiary": "#492901",
+          "on-surface-variant": "#c0c8cb",
+          "tertiary-fixed": "#ffdcbe",
+          "surface-container-high": "#1e2c2f",
+          "on-secondary-fixed": "#241a00",
+          "on-primary-container": "#87bbce",
+          "surface-container-highest": "#29373a",
+          "tertiary-container": "#623d13",
+          "primary-container": "#0f4c5c",
+          "on-tertiary-container": "#dda975",
+          "surface-tint": "#9acee1",
+          "on-tertiary-fixed": "#2c1600",
+          "secondary-container": "#af8d11",
+          "on-surface": "#d6e5e9",
+          "inverse-surface": "#d6e5e9",
+          "background": "#071518",
+          "surface-bright": "#2e3b3f",
+          "surface-container-lowest": "#031013",
+          "primary-fixed": "#b6ebfe",
+          "on-error-container": "#ffdad6",
+          "champagne-gold": "#d4af37",
+          "secondary-fixed": "#ffe088",
+          "surface-variant": "#29373a",
+          "surface-container-low": "#101e21",
+          "secondary-fixed-dim": "#e9c349",
+          "on-primary-fixed-variant": "#114d5d",
+          "outline-variant": "#40484b",
+          "error-container": "#93000a",
+          "on-background": "#d6e5e9",
+          "inverse-primary": "#306576",
+          "on-error": "#690005",
+          "inverse-on-surface": "#253336",
+          "source-gold": "#F5BE41",
+          "primary-fixed-dim": "#9acee1",
+          "emerald-teal": "#0f4c5c",
+          "secondary": "#e9c349",
+          "jungle-obsidian": "#0d1b1e",
+          "pure-white": "#FFFFFF",
+          "on-primary-fixed": "#001f28",
+          "tertiary": "#f3bc87",
+          "surface": "#071518",
+          "on-tertiary-fixed-variant": "#643e14",
+          "primary": "#9acee1",
+          "on-primary": "#003542",
+          "surface-dim": "#071518"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.125rem",
+          "lg": "0.25rem",
+          "xl": "0.5rem",
+          "full": "0.75rem"
+        },
+        "spacing": {
+          "space-md": "1.5rem",
+          "space-sm": "0.75rem",
+          "margin": "3rem",
+          "space-xl": "6rem",
+          "space-lg": "3rem",
+          "space-xs": "0.25rem",
+          "gutter": "2rem"
+        },
+        "fontFamily": {
+          "headline-lg-mobile": [
+            "Playfair Display"
+          ],
+          "body-sm": [
+            "Inter"
+          ],
+          "body-md": [
+            "Inter"
+          ],
+          "headline-lg": [
+            "Playfair Display"
+          ],
+          "headline-sm": [
+            "Playfair Display"
+          ],
+          "headline-xl": [
+            "Playfair Display"
+          ],
+          "body-lg": [
+            "Inter"
+          ],
+          "label-sm": [
+            "Inter"
+          ],
+          "label-lg": [
+            "Inter"
+          ],
+          "headline-xl-mobile": [
+            "Playfair Display"
+          ],
+          "label-md": [
+            "Inter"
+          ],
+          "headline-md": [
+            "Playfair Display"
+          ]
+        },
+        "fontSize": {
+          "headline-lg-mobile": [
+            "28px",
+            {
+              "lineHeight": "36px",
+              "fontWeight": "500"
+            }
+          ],
+          "body-sm": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "fontWeight": "400"
+            }
+          ],
+          "body-md": [
+            "16px",
+            {
+              "lineHeight": "24px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-lg": [
+            "40px",
+            {
+              "lineHeight": "48px",
+              "fontWeight": "500"
+            }
+          ],
+          "headline-sm": [
+            "24px",
+            {
+              "lineHeight": "32px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-xl": [
+            "56px",
+            {
+              "lineHeight": "64px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "600"
+            }
+          ],
+          "body-lg": [
+            "18px",
+            {
+              "lineHeight": "28px",
+              "fontWeight": "400"
+            }
+          ],
+          "label-sm": [
+            "10px",
+            {
+              "lineHeight": "14px",
+              "letterSpacing": "0.1em",
+              "fontWeight": "600"
+            }
+          ],
+          "label-lg": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "letterSpacing": "0.05em",
+              "fontWeight": "500"
+            }
+          ],
+          "headline-xl-mobile": [
+            "36px",
+            {
+              "lineHeight": "44px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "label-md": [
+            "12px",
+            {
+              "lineHeight": "16px",
+              "letterSpacing": "0.08em",
+              "fontWeight": "500"
+            }
+          ],
+          "headline-md": [
+            "32px",
+            {
+              "lineHeight": "40px",
+              "fontWeight": "500"
+            }
+          ]
+        }
+      },
+    },
+  }
+</script><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/></head><body class="bg-surface font-body-md text-on-surface"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-7xl mx-auto px-margin flex items-center justify-between"><div class="flex items-center gap-4"><img alt="maya_lux_experiences_logo.png" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAePKV68VUjbs0fsO2ow2d5W_82ubYX7S18lNR_C75XzF8ehnegHBsopcscLQ7GuNywOUnh7x58WVxPJy7_hJLn1vIhwaW4Z5O3pkB3A1R3TW15Mh3F2E_rn3i3svWaqy2QdjQ2YzqK-aF5r7NjxpupGzPaEmSS-yuEdSEA5vyFT5bUlaJ2J1xTsJ47oSzUPCjb7yJPrUEgUl0M3g4wZUVvDMNjVS4Gfkvv4ieyHLxD_nZKZSkkxz4LvQ"/><span class="font-headline-sm tracking-widest uppercase text-on-surface font-semibold">Maya Lux</span></div><nav class="hidden lg:flex items-center gap-space-md" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg"><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-en="Home" data-es="Inicio" data-path="inicio" href="#">Inicio</a><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-en="Packages" data-es="Paquetes" data-path="paquetes" href="#">Paquetes</a><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-en="Promotions" data-es="Promociones" data-path="promociones" href="#">Promociones</a><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-en="Transportation" data-es="Transportación" data-path="transportacion" href="#">Transportación</a><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-en="Reservations" data-es="Reservas" data-path="reservas" href="#">Reservas</a><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-en="Confirmation" data-es="Confirmación" data-path="confirmacion" href="#">Confirmación</a><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-en="Contact" data-es="Contacto" data-path="contacto" href="#">Contacto</a></nav><div class="flex items-center gap-space-sm"><a class="hidden sm:flex items-center gap-2 bg-emerald-teal text-on-primary px-4 py-2 rounded-xl text-label-lg hover:bg-opacity-90 transition-all" href="https://wa.me/" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">chat</span>WhatsApp</a><!-- Language Toggle Switch -->
+<div class="flex items-center bg-surface-container rounded-full p-1 border border-outline-variant/30 text-label-sm">
+<button class="px-2.5 py-1 rounded-full font-semibold transition-all bg-champagne-gold text-on-secondary" id="lang-es" onclick="setLanguage('es')">ES</button>
+<button class="px-2.5 py-1 rounded-full font-semibold transition-all text-on-surface-variant hover:text-on-surface" id="lang-en" onclick="setLanguage('en')">EN</button>
+</div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface"><div class="flex flex-col w-full min-h-screen bg-surface text-on-surface">
+<!-- Atmospheric glow backgrounds -->
+<div class="absolute top-0 right-0 w-96 h-96 bg-emerald-teal/10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute top-1/2 left-0 w-96 h-96 bg-secondary/5 rounded-full blur-3xl pointer-events-none"></div>
+<!-- Main Container with fluid margins -->
+<div class="max-w-5xl mx-auto px-margin py-space-xl w-full relative z-10 flex flex-col gap-space-lg">
+<!-- Section 1: Success Banner -->
+<div class="flex flex-col items-center text-center py-space-md bg-surface-container-low rounded-xl relative overflow-hidden shadow-xl">
+<div class="absolute inset-0 bg-gradient-to-br from-champagne-gold/10 via-transparent to-primary/5 pointer-events-none"></div>
+<!-- Elegant gold/emerald success icon -->
+<div class="w-20 h-20 rounded-full bg-emerald-teal flex items-center justify-center mb-space-md shadow-lg border border-champagne-gold/30">
+<span class="material-symbols-outlined text-champagne-gold text-[40px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<span class="text-label-md text-champagne-gold uppercase tracking-widest mb-2" data-en="Official Folio #MLX-88429" data-es="Folio Oficial #MLX-88429">Folio Oficial #MLX-88429</span>
+<h1 class="font-headline-xl text-on-surface mb-space-xs font-headline-xl" data-en="Reservation Successfully Confirmed!" data-es="¡Reserva Confirmada con Éxito!">¡Reserva Confirmada con Éxito!</h1>
+<p class="text-body-lg text-on-surface-variant max-w-xl" data-en="Your journey toward ultimate exclusivity in the Riviera Maya has been registered and secured in our system." data-es="Su viaje hacia la máxima exclusividad en la Riviera Maya ha sido registrado y asegurado en nuestro sistema.">Su viaje hacia la máxima exclusividad en la Riviera Maya ha sido registrado y asegurado en nuestro sistema.</p>
+</div>
+<!-- Grid Layout for Details & Financials -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md">
+<!-- Section 2: Resumen de la Experiencia Exclusiva (8 cols) -->
+<div class="lg:col-span-8 flex flex-col bg-surface-container rounded-xl p-space-md shadow-md relative overflow-hidden">
+<div class="flex items-center justify-between mb-space-md pb-space-sm border-b border-outline-variant/20">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-champagne-gold text-[28px]">diamond</span>
+<h3 class="font-headline-md text-on-surface" data-en="Experience Details" data-es="Detalle de la Experiencia">Detalle de la Experiencia</h3>
+</div>
+<span class="px-3 py-1 bg-emerald-teal text-primary-fixed text-label-sm rounded-full" data-en="Exclusive VIP" data-es="VIP Exclusivo">VIP Exclusivo</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md items-center mb-space-md">
+<div class="w-full h-48 rounded-lg overflow-hidden relative">
+<div class="w-full h-full bg-cover bg-center" data-alt="Cinematic luxury photography of Chichen Itza pyramid bathed in golden morning light with lush Mayan jungle surrounding the ancient archaeological wonder, high-end travel aesthetic, deep teal and champagne gold tones." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC6uQMdb1ex_PTwACTGzGkjclTCOzDfY9cPq_QuIRVFBIy6cT1OFlYKrMZAVuzRibbhIv1xGcFmXoAffmeUscYj32Qu7AwW0Y5llM7f6gZlVG8q9A9hvGGGTkpsDyBd1kjokhUQhTGS8yYPcSYfBpn5Q_O7WYqsIUkIO7DDHqFPYYaE4tUNGJ59KBf-Olo-CpnWQsvUlY1Rk7bsWnna8Jcmy7HHbE7MwWSMwk300Nw')"></div>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-headline-sm text-on-surface" data-en="Chichen Itza VIP Experience" data-es="Chichén Itzá VIP Experience">Chichén Itzá VIP Experience</h4>
+<div class="flex items-center gap-2 text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-champagne-gold">calendar_today</span>
+<span data-en="October 11, 2024 — 07:30 AM" data-es="11 de Octubre, 2024 — 07:30 AM">11 de Octubre, 2024 — 07:30 AM</span>
+</div>
+<div class="flex items-center gap-2 text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-champagne-gold">group</span>
+<span data-en="2 Adults (Private Preferential Access)" data-es="2 Adultos (Acceso Preferencial Privado)">2 Adultos (Acceso Preferencial Privado)</span>
+</div>
+<div class="flex items-center gap-2 text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-champagne-gold">directions_car</span>
+<span data-en="Private Mercedes-Benz Transportation" data-es="Transportación Mercedes-Benz Privada">Transportación Mercedes-Benz Privada</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded-lg flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface flex items-center justify-center text-champagne-gold font-bold">RM</div>
+<div>
+<p class="text-label-sm text-outline uppercase" data-en="Assigned Concierge" data-es="Concierge Asignado">Concierge Asignado</p>
+<p class="text-body-md text-on-surface font-semibold">Rodrigo M.</p>
+</div>
+</div>
+<a class="flex items-center gap-2 bg-emerald-teal text-on-primary px-4 py-2 rounded-xl text-label-lg hover:bg-opacity-90 transition-all" href="https://wa.me/" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span data-en="Contact" data-es="Contactar">Contactar</span>
+</a>
+</div>
+</div>
+<!-- Section 3: Detalle Financiero y Pago (4 cols) -->
+<div class="lg:col-span-4 flex flex-col bg-surface-container rounded-xl p-space-md shadow-md justify-between">
+<div>
+<div class="flex items-center gap-3 mb-space-md pb-space-sm border-b border-outline-variant/20">
+<span class="material-symbols-outlined text-champagne-gold text-[28px]">payments</span>
+<h3 class="font-headline-md text-on-surface" data-en="Financial Summary" data-es="Resumen Financiero">Resumen Financiero</h3>
+</div>
+<div class="flex flex-col gap-space-sm mb-space-md">
+<div class="flex justify-between items-center text-body-sm">
+<span class="text-on-surface-variant" data-en="Base Experience" data-es="Experiencia Base">Experiencia Base</span>
+<span class="text-on-surface">$1,300.00 USD</span>
+</div>
+<div class="flex justify-between items-center text-body-sm">
+<span class="text-on-surface-variant" data-en="Concierge &amp; VIP Services" data-es="Servicios de Concierge &amp; VIP">Servicios de Concierge &amp; VIP</span>
+<span class="text-on-surface">$150.00 USD</span>
+</div>
+<div class="flex justify-between items-center text-body-sm pt-space-sm border-t border-outline-variant/20 font-semibold">
+<span class="text-on-surface" data-en="Total Paid" data-es="Total Pagado">Total Pagado</span>
+<span class="text-champagne-gold text-headline-sm">$1,450 USD</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded-lg flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">credit_card</span>
+<span class="text-body-sm text-on-surface">Visa •••• 9204</span>
+</div>
+<span class="text-label-sm text-emerald-400 bg-emerald-teal/30 px-2 py-0.5 rounded text-primary" data-en="Approved" data-es="Aprobado">Aprobado</span>
+</div>
+<p class="text-label-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">lock</span>
+<span data-en="256-bit SSL Secure Transaction" data-es="Transacción Segura 256-bit SSL">Transacción Segura 256-bit SSL</span>
+</p>
+</div>
+</div>
+</div>
+<!-- Section 4: Instrucciones de Abordaje y Próximos Pasos -->
+<div class="bg-surface-container rounded-xl p-space-md shadow-md relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div class="absolute left-0 top-0 bottom-0 w-2 bg-champagne-gold"></div>
+<div class="flex items-start gap-space-md">
+<div class="w-12 h-12 rounded-full bg-champagne-gold/10 flex items-center justify-center shrink-0 mt-1">
+<span class="material-symbols-outlined text-champagne-gold text-[24px]">room_service</span>
+</div>
+<div class="flex flex-col">
+<span class="text-label-md text-champagne-gold uppercase tracking-wider mb-1" data-en="Boarding Instructions" data-es="Instrucciones de Abordaje">Instrucciones de Abordaje</span>
+<h4 class="font-headline-sm text-on-surface mb-2" data-en="Your private driver awaits you" data-es="Su chofer privado lo espera">Su chofer privado lo espera</h4>
+<p class="text-body-md text-on-surface-variant" data-en='Your Mercedes-Benz transportation will be ready and your private driver will wait for you promptly in the main lobby of the &lt;strong class="text-on-surface"&gt;Rosewood Mayakoba&lt;/strong&gt; resort at the indicated time.' data-es='Su transportación Mercedes-Benz estará lista y su chofer privado lo aguardará puntualmente en el lobby principal del resort &lt;strong class="text-on-surface"&gt;Rosewood Mayakoba&lt;/strong&gt; a la hora indicada.'>Su transportación Mercedes-Benz estará lista y su chofer privado lo aguardará puntualmente en el lobby principal del resort <strong class="text-on-surface">Rosewood Mayakoba</strong> a la hora indicada.</p>
+</div>
+</div>
+<div class="shrink-0">
+<div class="px-4 py-3 bg-surface-container-low rounded-xl text-center border border-champagne-gold/20">
+<span class="text-label-sm text-outline block" data-en="Citation Time" data-es="Hora de Citación">Hora de Citación</span>
+<span class="font-headline-sm text-champagne-gold">07:15 AM</span>
+</div>
+</div>
+</div>
+<!-- Section 5: Acciones Principales -->
+<div class="flex flex-col sm:flex-row items-center justify-center gap-space-md pt-space-sm">
+<button class="w-full sm:w-auto bg-champagne-gold text-on-secondary font-semibold px-8 py-3.5 rounded-xl text-label-lg hover:bg-opacity-90 transition-all flex items-center justify-center gap-2 shadow-lg" onclick="window.print()">
+<span class="material-symbols-outlined text-[20px]">download</span>
+<span data-en="Download PDF Receipt" data-es="Descargar Comprobante PDF">Descargar Comprobante PDF</span>
+</button>
+<a class="w-full sm:w-auto bg-emerald-teal text-on-primary font-semibold px-8 py-3.5 rounded-xl text-label-lg hover:bg-opacity-90 transition-all flex items-center justify-center gap-2 shadow-lg" href="https://wa.me/" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span data-en="Contact Concierge via WhatsApp" data-es="Contactar Concierge por WhatsApp">Contactar Concierge por WhatsApp</span>
+</a>
+<a class="w-full sm:w-auto bg-surface-container text-on-surface font-semibold px-8 py-3.5 rounded-xl text-label-lg hover:bg-surface-container-high transition-all flex items-center justify-center gap-2 border border-outline-variant/30" href="#">
+<span class="material-symbols-outlined text-[20px]">home</span>
+<span data-en="Back to Home" data-es="Volver al Inicio">Volver al Inicio</span>
+</a>
+</div>
+</div>
+</div></main><footer class="w-full bg-surface-container-low py-space-lg"><div class="max-w-7xl mx-auto px-margin flex flex-col md:flex-row justify-between items-center gap-space-md"><div class="flex flex-col items-center md:items-start"><span class="font-headline-sm text-on-surface mb-2">Maya Lux Experiences</span><p class="text-body-sm text-on-surface-variant max-w-sm text-center md:text-left" data-en="Exclusivity and refinement in the heart of the Riviera Maya." data-es="Exclusividad y refinamiento en el corazón de la Riviera Maya.">Exclusividad y refinamiento en el corazón de la Riviera Maya.</p></div><div class="flex flex-wrap justify-center gap-space-md text-body-sm text-on-surface-variant"><a class="hover:text-on-surface transition-colors" data-en="Privacy" data-es="Privacidad" href="#">Privacidad</a><a class="hover:text-on-surface transition-colors" data-en="Terms" data-es="Términos" href="#">Términos</a><a class="hover:text-on-surface transition-colors" data-en="Legal" data-es="Legal" href="#">Legal</a></div></div><div class="max-w-7xl mx-auto px-margin mt-space-md pt-space-md border-t border-outline-variant/20 text-center text-label-sm text-outline" data-en="© 2024 Maya Lux Experiences. All rights reserved." data-es="© 2024 Maya Lux Experiences. Todos los derechos reservados.">© 2024 Maya Lux Experiences. Todos los derechos reservados.</div></footer><script>
+  function setLanguage(lang) {
+    const esBtn = document.getElementById('lang-es');
+    const enBtn = document.getElementById('lang-en');
+    
+    if (lang === 'es') {
+      esBtn.className = "px-2.5 py-1 rounded-full font-semibold transition-all bg-champagne-gold text-on-secondary";
+      enBtn.className = "px-2.5 py-1 rounded-full font-semibold transition-all text-on-surface-variant hover:text-on-surface";
+    } else {
+      enBtn.className = "px-2.5 py-1 rounded-full font-semibold transition-all bg-champagne-gold text-on-secondary";
+      esBtn.className = "px-2.5 py-1 rounded-full font-semibold transition-all text-on-surface-variant hover:text-on-surface";
+    }
+
+    const elements = document.querySelectorAll('[data-es][data-en]');
+    elements.forEach(el => {
+      const text = el.getAttribute(`data-${lang}`);
+      if (text) {
+        if (text.includes('<strong')) {
+          el.innerHTML = text;
+        } else {
+          el.textContent = text;
+        }
+      }
+    });
+  }
+</script></body></html>

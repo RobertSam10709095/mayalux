@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-secondary": "#3c2f00",
+          "on-secondary-container": "#342800",
+          "source-cyan": "#011C28",
+          "on-secondary-fixed-variant": "#574500",
+          "error": "#ffb4ab",
+          "surface-container": "#142225",
+          "tertiary-fixed-dim": "#f3bc87",
+          "outline": "#8a9295",
+          "on-tertiary": "#492901",
+          "on-surface-variant": "#c0c8cb",
+          "tertiary-fixed": "#ffdcbe",
+          "surface-container-high": "#1e2c2f",
+          "on-secondary-fixed": "#241a00",
+          "on-primary-container": "#87bbce",
+          "surface-container-highest": "#29373a",
+          "tertiary-container": "#623d13",
+          "primary-container": "#0f4c5c",
+          "on-tertiary-container": "#dda975",
+          "surface-tint": "#9acee1",
+          "on-tertiary-fixed": "#2c1600",
+          "secondary-container": "#af8d11",
+          "on-surface": "#d6e5e9",
+          "inverse-surface": "#d6e5e9",
+          "background": "#071518",
+          "surface-bright": "#2e3b3f",
+          "surface-container-lowest": "#031013",
+          "primary-fixed": "#b6ebfe",
+          "on-error-container": "#ffdad6",
+          "champagne-gold": "#d4af37",
+          "secondary-fixed": "#ffe088",
+          "surface-variant": "#29373a",
+          "surface-container-low": "#101e21",
+          "secondary-fixed-dim": "#e9c349",
+          "on-primary-fixed-variant": "#114d5d",
+          "outline-variant": "#40484b",
+          "error-container": "#93000a",
+          "on-background": "#d6e5e9",
+          "inverse-primary": "#306576",
+          "on-error": "#690005",
+          "inverse-on-surface": "#253336",
+          "source-gold": "#F5BE41",
+          "primary-fixed-dim": "#9acee1",
+          "emerald-teal": "#0f4c5c",
+          "secondary": "#e9c349",
+          "jungle-obsidian": "#0d1b1e",
+          "pure-white": "#FFFFFF",
+          "on-primary-fixed": "#001f28",
+          "tertiary": "#f3bc87",
+          "surface": "#071518",
+          "on-tertiary-fixed-variant": "#643e14",
+          "primary": "#9acee1",
+          "on-primary": "#003542",
+          "surface-dim": "#071518"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.125rem",
+          "lg": "0.25rem",
+          "xl": "0.5rem",
+          "full": "0.75rem"
+        },
+        "spacing": {
+          "space-md": "1.5rem",
+          "space-sm": "0.75rem",
+          "margin": "3rem",
+          "space-xl": "6rem",
+          "space-lg": "3rem",
+          "space-xs": "0.25rem",
+          "gutter": "2rem"
+        },
+        "fontFamily": {
+          "headline-lg-mobile": [
+            "Playfair Display"
+          ],
+          "body-sm": [
+            "Inter"
+          ],
+          "body-md": [
+            "Inter"
+          ],
+          "headline-lg": [
+            "Playfair Display"
+          ],
+          "headline-sm": [
+            "Playfair Display"
+          ],
+          "headline-xl": [
+            "Playfair Display"
+          ],
+          "body-lg": [
+            "Inter"
+          ],
+          "label-sm": [
+            "Inter"
+          ],
+          "label-lg": [
+            "Inter"
+          ],
+          "headline-xl-mobile": [
+            "Playfair Display"
+          ],
+          "label-md": [
+            "Inter"
+          ],
+          "headline-md": [
+            "Playfair Display"
+          ]
+        },
+        "fontSize": {
+          "headline-lg-mobile": [
+            "28px",
+            {
+              "lineHeight": "36px",
+              "fontWeight": "500"
+            }
+          ],
+          "body-sm": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "fontWeight": "400"
+            }
+          ],
+          "body-md": [
+            "16px",
+            {
+              "lineHeight": "24px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-lg": [
+            "40px",
+            {
+              "lineHeight": "48px",
+              "fontWeight": "500"
+            }
+          ],
+          "headline-sm": [
+            "24px",
+            {
+              "lineHeight": "32px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-xl": [
+            "56px",
+            {
+              "lineHeight": "64px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "600"
+            }
+          ],
+          "body-lg": [
+            "18px",
+            {
+              "lineHeight": "28px",
+              "fontWeight": "400"
+            }
+          ],
+          "label-sm": [
+            "10px",
+            {
+              "lineHeight": "14px",
+              "letterSpacing": "0.1em",
+              "fontWeight": "600"
+            }
+          ],
+          "label-lg": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "letterSpacing": "0.05em",
+              "fontWeight": "500"
+            }
+          ],
+          "headline-xl-mobile": [
+            "36px",
+            {
+              "lineHeight": "44px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "label-md": [
+            "12px",
+            {
+              "lineHeight": "16px",
+              "letterSpacing": "0.08em",
+              "fontWeight": "500"
+            }
+          ],
+          "headline-md": [
+            "32px",
+            {
+              "lineHeight": "40px",
+              "fontWeight": "500"
+            }
+          ]
+        }
+      },
+    },
+  }
+</script><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/></head><body class="bg-surface font-body-md text-on-surface"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-7xl mx-auto px-margin flex items-center justify-between"><div class="flex items-center gap-4"><img alt="maya_lux_experiences_logo.png" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAePKV68VUjbs0fsO2ow2d5W_82ubYX7S18lNR_C75XzF8ehnegHBsopcscLQ7GuNywOUnh7x58WVxPJy7_hJLn1vIhwaW4Z5O3pkB3A1R3TW15Mh3F2E_rn3i3svWaqy2QdjQ2YzqK-aF5r7NjxpupGzPaEmSS-yuEdSEA5vyFT5bUlaJ2J1xTsJ47oSzUPCjb7yJPrUEgUl0M3g4wZUVvDMNjVS4Gfkvv4ieyHLxD_nZKZSkkxz4LvQ"/><span class="font-headline-sm tracking-widest uppercase text-on-surface font-semibold">Maya Lux</span></div><nav class="hidden lg:flex items-center gap-space-md" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg"><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-i18n="nav-inicio" data-path="inicio" href="#">Inicio</a><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-i18n="nav-paquetes" data-path="paquetes" href="#">Paquetes</a><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-i18n="nav-tours" data-path="tours-detallados" href="#">Tours Detallados</a><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-i18n="nav-promociones" data-path="promociones" href="#">Promociones</a><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-i18n="nav-transportacion" data-path="transportacion" href="#">Transportación</a><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-i18n="nav-reservas" data-path="reservas" href="#">Reservas</a><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-i18n="nav-contacto" data-path="contacto" href="#">Contacto</a></nav><div class="flex items-center gap-space-sm"><a class="hidden sm:flex items-center gap-2 bg-emerald-teal text-on-primary px-4 py-2 rounded-xl text-label-lg hover:bg-opacity-90 transition-all" href="https://wa.me/" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">chat</span>WhatsApp</a><div class="flex items-center bg-surface-container rounded-full p-0.5 border border-outline-variant/30 text-label-sm font-semibold"><button class="px-2.5 py-1 rounded-full transition-all bg-champagne-gold text-jungle-obsidian" id="btn-es" onclick="setLanguage('es')">ES</button><button class="px-2.5 py-1 rounded-full transition-all text-on-surface-variant hover:text-on-surface" id="btn-en" onclick="setLanguage('en')">EN</button></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface"><div class="flex flex-col w-full bg-surface text-on-surface">
+<!-- Hero / Header Section -->
+<section class="relative w-full pt-16 pb-12 overflow-hidden bg-gradient-to-b from-surface-container-lowest to-surface">
+<div class="absolute inset-0 opacity-10 bg-[radial-gradient(#d4af37_1px,transparent_1px)] [background-size:32px_32px]"></div>
+<div class="max-w-7xl mx-auto px-margin relative z-10 text-center">
+<span class="text-label-sm uppercase tracking-widest text-champagne-gold mb-3 inline-block" data-i18n="hero-subtitle">Exclusividad &amp; Refinamiento</span>
+<h1 class="font-headline-xl text-headline-xl-mobile md:text-headline-xl text-on-surface mb-6">
+<span data-i18n="hero-title-1">Colección Privada:</span> <span class="text-champagne-gold italic font-normal" data-i18n="hero-title-2">Paquetes de Tours Exclusivos</span>
+</h1>
+<p class="font-body-lg text-on-surface-variant max-w-3xl mx-auto font-light leading-relaxed" data-i18n="hero-desc">
+        Itinerarios diseñados con precisión milimétrica para sumergirte en los secretos más recónditos de la Riviera Maya, fusionando la opulencia contemporánea con la herencia ancestral maya.
+      </p>
+</div>
+</section>
+<!-- Filter Navigation -->
+<section class="w-full pb-12 max-w-7xl mx-auto px-margin">
+<div class="flex flex-wrap items-center justify-center gap-3">
+<button class="filter-btn px-6 py-2.5 rounded-full text-label-lg transition-all bg-champagne-gold text-jungle-obsidian font-medium shadow-md" data-filter="todos" data-i18n="filter-todos" onclick="filterPackages('todos')">Todos</button>
+<button class="filter-btn px-6 py-2.5 rounded-full text-label-lg transition-all bg-surface-container-high text-on-surface-variant hover:text-on-surface hover:bg-emerald-teal/40" data-filter="cenotes" data-i18n="filter-cenotes" onclick="filterPackages('cenotes')">Cenotes Ocultos</button>
+<button class="filter-btn px-6 py-2.5 rounded-full text-label-lg transition-all bg-surface-container-high text-on-surface-variant hover:text-on-surface hover:bg-emerald-teal/40" data-filter="arqueologia" data-i18n="filter-arqueologia" onclick="filterPackages('arqueologia')">Arqueología Maya</button>
+<button class="filter-btn px-6 py-2.5 rounded-full text-label-lg transition-all bg-surface-container-high text-on-surface-variant hover:text-on-surface hover:bg-emerald-teal/40" data-filter="yate" data-i18n="filter-yate" onclick="filterPackages('yate')">Expediciones en Yate</button>
+<button class="filter-btn px-6 py-2.5 rounded-full text-label-lg transition-all bg-surface-container-high text-on-surface-variant hover:text-on-surface hover:bg-emerald-teal/40" data-filter="ecolujo" data-i18n="filter-ecolujo" onclick="filterPackages('ecolujo')">Eco-Lujo</button>
+<button class="filter-btn px-6 py-2.5 rounded-full text-label-lg transition-all bg-surface-container-high text-on-surface-variant hover:text-on-surface hover:bg-emerald-teal/40" data-filter="aventura" data-i18n="filter-aventura" onclick="filterPackages('aventura')">Aventura</button>
+</div>
+</section>
+<!-- Packages Grid -->
+<section class="w-full pb-20 max-w-7xl mx-auto px-margin">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="packages-grid">
+<!-- Card 1: Chichén Itzá VIP -->
+<div class="package-card flex flex-col justify-between bg-surface-container rounded-xl overflow-hidden shadow-xl border border-champagne-gold/15 transition-transform duration-300 hover:-translate-y-1.5" data-category="arqueologia">
+<div class="relative h-64 w-full bg-cover bg-center" data-alt="Majestic view of Chichen Itza pyramid at early sunrise with golden sunlight illuminating ancient Mayan stone architecture, surrounded by lush jungle foliage and mystical atmosphere." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBlJI4cFYjVhsjVi0kIfjp_M8VQmY7gCQfc9ge9WKT4bP6LHpq99LEeqCJV2sRGoSuQImiDji6mUjhqXvVR9LRSOQlJ3nvxVNwPZBFE4iOnb4j7qpY-jIINupbkkfR0YzD3CV2uqyE5XocSdWiBnnjE5cSJqeXsLr36QENNNhpmPb9ys42o8_dInEyR2Q9Ve-LyCalV3Msz3o-auefozscosNdjjBiGwsxJ0CKcWRI')">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+<span class="absolute top-4 right-4 bg-jungle-obsidian/80 backdrop-blur-md text-champagne-gold px-3 py-1 rounded-full text-label-sm border border-champagne-gold/30" data-i18n="card1-badge">VIP Privado</span>
+<div class="absolute bottom-4 left-4 right-4 flex justify-between items-end">
+<div>
+<span class="text-label-sm text-primary uppercase" data-i18n="card1-time">12 Horas</span>
+<h3 class="font-headline-sm text-on-surface" data-i18n="card1-title">Chichén Itzá VIP Privado</h3>
+</div>
+<span class="font-headline-md text-champagne-gold">$2,450 <span class="text-body-sm text-outline">USD</span></span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow justify-between">
+<ul class="space-y-2 mb-6 text-body-sm text-on-surface-variant">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-champagne-gold text-[16px]">check</span> <span data-i18n="card1-feat1">Acceso anticipado exclusivo</span></li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-champagne-gold text-[16px]">check</span> <span data-i18n="card1-feat2">Guía arqueólogo doctorado</span></li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-champagne-gold text-[16px]">check</span> <span data-i18n="card1-feat3">Almuerzo gourmet y champagne</span></li>
+</ul>
+<button class="w-full bg-emerald-teal text-on-primary py-3 rounded-xl font-medium text-label-lg hover:bg-champagne-gold hover:text-jungle-obsidian transition-all shadow-md" data-i18n="btn-reservar" onclick="openBookingModal('Chichén Itzá VIP Privado', '$2,450 USD')">Reservar Experiencia</button>
+</div>
+</div>
+<!-- Card 2: Cenotes Sagrados -->
+<div class="package-card flex flex-col justify-between bg-surface-container rounded-xl overflow-hidden shadow-xl border border-champagne-gold/15 transition-transform duration-300 hover:-translate-y-1.5" data-category="cenotes">
+<div class="relative h-64 w-full bg-cover bg-center" data-alt="Crystal clear underground cenote in Riviera Maya with ethereal sunbeams piercing through cave openings, hanging tree roots, turquoise water, and high-end snorkeling equipment laid out on wooden dock." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuClNUn-mVfwiGRierPTZew9pB9rCsg0giL3afhTwo5hbJec01SEe_mFY5ZBPlVe8CdMe8CjXa9C6YCZx-OvQaolRFCAQ27cNsfx1MZUKz_aNQRTT9JS-UN00H4C_5pczZv2lTsUow28lbLP9N-SJlb-aNj6ldNsX-BdJhtDulOznHHBl_ZnE7EET49eDajfD9h9-lg3EELvbw_49EEn1scs7INCWGu5sN1UkcEjQLo')">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+<span class="absolute top-4 right-4 bg-jungle-obsidian/80 backdrop-blur-md text-champagne-gold px-3 py-1 rounded-full text-label-sm border border-champagne-gold/30" data-i18n="card2-badge">Eco-Lujo</span>
+<div class="absolute bottom-4 left-4 right-4 flex justify-between items-end">
+<div>
+<span class="text-label-sm text-primary uppercase" data-i18n="card2-time">6 Horas</span>
+<h3 class="font-headline-sm text-on-surface" data-i18n="card2-title">Expedición Cenotes &amp; Snorkel</h3>
+</div>
+<span class="font-headline-md text-champagne-gold">$1,200 <span class="text-body-sm text-outline">USD</span></span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow justify-between">
+<ul class="space-y-2 mb-6 text-body-sm text-on-surface-variant">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-champagne-gold text-[16px]">check</span> <span data-i18n="card2-feat1">Cenotes cerrados exclusivos</span></li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-champagne-gold text-[16px]">check</span> <span data-i18n="card2-feat2">Equipo de alta gama incluido</span></li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-champagne-gold text-[16px]">check</span> <span data-i18n="card2-feat3">Fotógrafo submarino profesional</span></li>
+</ul>
+<button class="w-full bg-emerald-teal text-on-primary py-3 rounded-xl font-medium text-label-lg hover:bg-champagne-gold hover:text-jungle-obsidian transition-all shadow-md" data-i18n="btn-reservar" onclick="openBookingModal('Expedición Cenotes &amp; Snorkel', '$1,200 USD')">Reservar Experiencia</button>
+</div>
+</div>
+<!-- Card 3: Tulum & Catamarán -->
+<div class="package-card flex flex-col justify-between bg-surface-container rounded-xl overflow-hidden shadow-xl border border-champagne-gold/15 transition-transform duration-300 hover:-translate-y-1.5" data-category="yate">
+<div class="relative h-64 w-full bg-cover bg-center" data-alt="Luxurious white catamaran sailing along the turquoise Caribbean coastline of Tulum, with ancient Mayan ruins perched dramatically on a cliff in the background under a pristine sunny sky." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDF7ErakcEpeqtgQtl8-7NpGW5fjNCoqskVZuxYzvFLYpLfS8acCe1XIqWrbdiX1dOs_nu8KZwT3amGZNVxK6ZCSoQuCwyFXcoHhhVbsaBaSZ8qEAFJpm6nItHjC27TePwpdnTyEYkmf-Wf_eiEN1pI0pXc01hxaaZgSYFb4d77wPF2m5eM7rLfCszssM1ndgKOz8bJZSxcNSYfonUj4eAdKdwl3nfgpx51wWKXSYk')">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+<span class="absolute top-4 right-4 bg-jungle-obsidian/80 backdrop-blur-md text-champagne-gold px-3 py-1 rounded-full text-label-sm border border-champagne-gold/30" data-i18n="card3-badge">Privado / Yate</span>
+<div class="absolute bottom-4 left-4 right-4 flex justify-between items-end">
+<div>
+<span class="text-label-sm text-primary uppercase" data-i18n="card3-time">8 Horas</span>
+<h3 class="font-headline-sm text-on-surface" data-i18n="card3-title">Tulum &amp; Catamarán Privado</h3>
+</div>
+<span class="font-headline-md text-champagne-gold">$3,100 <span class="text-body-sm text-outline">USD</span></span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow justify-between">
+<ul class="space-y-2 mb-6 text-body-sm text-on-surface-variant">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-champagne-gold text-[16px]">check</span> <span data-i18n="card3-feat1">Tour arqueológico con historiador</span></li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-champagne-gold text-[16px]">check</span> <span data-i18n="card3-feat2">Catamarán de lujo privado</span></li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-champagne-gold text-[16px]">check</span> <span data-i18n="card3-feat3">Chef a bordo &amp; barra libre premium</span></li>
+</ul>
+<button class="w-full bg-emerald-teal text-on-primary py-3 rounded-xl font-medium text-label-lg hover:bg-champagne-gold hover:text-jungle-obsidian transition-all shadow-md" data-i18n="btn-reservar" onclick="openBookingModal('Tulum &amp; Catamarán Privado', '$3,100 USD')">Reservar Experiencia</button>
+</div>
+</div>
+<!-- Card 4: Sian Ka'an -->
+<div class="package-card flex flex-col justify-between bg-surface-container rounded-xl overflow-hidden shadow-xl border border-champagne-gold/15 transition-transform duration-300 hover:-translate-y-1.5" data-category="ecolujo">
+<div class="relative h-64 w-full bg-cover bg-center" data-alt="Pristine mangrove channels of Sian Ka'an Biosphere Reserve with crystal clear emerald waters reflecting lush jungle greenery and wild dolphins surfacing gracefully." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBZy2wFbAnuSRl_QKwdiKb7lPIqQQdTmCl18SesAqGSr3fpqLM7dWtnmR9KYvG4WZNd1SLe8dv-q6BNuD4ljwZBPz8UC4epY4ttCBHaiSPfz0wUygCW1MZIn9Oq-knkOD4fkmTTCfu0l4kD92_N7-Ur4Yr5IE123gKMqhtYvEEPPTSAKbCbDW-2TNQvTbRAKHJEaR4-rqL6RcHIC3Jyghpj2hI5LuO1EzsXd3TbrXQ')">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+<span class="absolute top-4 right-4 bg-jungle-obsidian/80 backdrop-blur-md text-champagne-gold px-3 py-1 rounded-full text-label-sm border border-champagne-gold/30" data-i18n="card4-badge">Eco-Lujo</span>
+<div class="absolute bottom-4 left-4 right-4 flex justify-between items-end">
+<div>
+<span class="text-label-sm text-primary uppercase" data-i18n="card4-time">7 Horas</span>
+<h3 class="font-headline-sm text-on-surface" data-i18n="card4-title">Sian Ka'an Reserva de la Biosfera</h3>
+</div>
+<span class="font-headline-md text-champagne-gold">$1,850 <span class="text-body-sm text-outline">USD</span></span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow justify-between">
+<ul class="space-y-2 mb-6 text-body-sm text-on-surface-variant">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-champagne-gold text-[16px]">check</span> <span data-i18n="card4-feat1">Navegación en lancha privada</span></li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-champagne-gold text-[16px]">check</span> <span data-i18n="card4-feat2">Avistamiento de fauna silvestre</span></li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-champagne-gold text-[16px]">check</span> <span data-i18n="card4-feat3">Almuerzo maridaje en la reserva</span></li>
+</ul>
+<button class="w-full bg-emerald-teal text-on-primary py-3 rounded-xl font-medium text-label-lg hover:bg-champagne-gold hover:text-jungle-obsidian transition-all shadow-md" data-i18n="btn-reservar" onclick="openBookingModal('Sian Ka\'an Reserva de la Biosfera', '$1,850 USD')">Reservar Experiencia</button>
+</div>
+</div>
+<!-- Card 5: Cobá Ancestral -->
+<div class="package-card flex flex-col justify-between bg-surface-container rounded-xl overflow-hidden shadow-xl border border-champagne-gold/15 transition-transform duration-300 hover:-translate-y-1.5" data-category="aventura">
+<div class="relative h-64 w-full bg-cover bg-center" data-alt="Ancient Mayan ruins emerging from the dense jungle canopy in Coba with private bicycle paths winding through tropical trees and mysterious stone stelae." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB4Qn2BVgc1OfAiryxErRPleIpJQp85tgGDjdyYjzadwugf_IVMw2UK-HdEdrV5Tiv659lrNLX1GglChb-Wj9pe202nmLRoOluODBxEOje5pQ5fS9Uf3DQ68-XjlCs6256vYF1rzU4yWGtnxy2cfsyIOazDdZkuIJMXZGGyGtvfzQyZ5538pKxyXpdRbRMJASv3PpGq_2V7O9fsOQDoO1rqAveo9aF2RIibDT3iZnw')">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+<span class="absolute top-4 right-4 bg-jungle-obsidian/80 backdrop-blur-md text-champagne-gold px-3 py-1 rounded-full text-label-sm border border-champagne-gold/30" data-i18n="card5-badge">Aventura VIP</span>
+<div class="absolute bottom-4 left-4 right-4 flex justify-between items-end">
+<div>
+<span class="text-label-sm text-primary uppercase" data-i18n="card5-time">8 Horas</span>
+<h3 class="font-headline-sm text-on-surface" data-i18n="card5-title">Cobá Ancestral &amp; Cenote Sotén</h3>
+</div>
+<span class="font-headline-md text-champagne-gold">$1,950 <span class="text-body-sm text-outline">USD</span></span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow justify-between">
+<ul class="space-y-2 mb-6 text-body-sm text-on-surface-variant">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-champagne-gold text-[16px]">check</span> <span data-i18n="card5-feat1">Bicicletas privadas &amp; guía experto</span></li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-champagne-gold text-[16px]">check</span> <span data-i18n="card5-feat2">Rapel en cenote subterráneo</span></li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-champagne-gold text-[16px]">check</span> <span data-i18n="card5-feat3">Cena maya privada bajo las estrellas</span></li>
+</ul>
+<button class="w-full bg-emerald-teal text-on-primary py-3 rounded-xl font-medium text-label-lg hover:bg-champagne-gold hover:text-jungle-obsidian transition-all shadow-md" data-i18n="btn-reservar" onclick="openBookingModal('Cobá Ancestral &amp; Cenote Sotén', '$1,950 USD')">Reservar Experiencia</button>
+</div>
+</div>
+<!-- Card 6: Holbox Eco-Yacht -->
+<div class="package-card flex flex-col justify-between bg-surface-container rounded-xl overflow-hidden shadow-xl border border-champagne-gold/15 transition-transform duration-300 hover:-translate-y-1.5" data-category="yate">
+<div class="relative h-64 w-full bg-cover bg-center" data-alt="Breathtaking sunset over the shallow crystal waters of Holbox island with a luxury private yacht anchored and glowing bioluminescent ripples on the water surface." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBGUyRzuOKWOO2qYqyqd4rMlMFuXnlOK3sz1D-h-45JFHrhK-lYLxrSVUO-THb0qfkKcc7OVyh2dYIsK6_nhBA6XWRR8lu8eq76hxntduy_2BkLLk3INDKpaM1Dfv41MhRv8Jdq4SQxpx4s93dijPw-iqyAknK3S3dcZKdnIcM-3nWITPmEXRBySYLWFPcCieVPfTbD0yf05P5wSZ0ynkm9rUB2O9Mg18xd3j1vKnc')">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+<span class="absolute top-4 right-4 bg-jungle-obsidian/80 backdrop-blur-md text-champagne-gold px-3 py-1 rounded-full text-label-sm border border-champagne-gold/30" data-i18n="card6-badge">Ultra Lujo</span>
+<div class="absolute bottom-4 left-4 right-4 flex justify-between items-end">
+<div>
+<span class="text-label-sm text-primary uppercase" data-i18n="card6-time">10 Horas</span>
+<h3 class="font-headline-sm text-on-surface" data-i18n="card6-title">Holbox Eco-Yacht Sunset</h3>
+</div>
+<span class="font-headline-md text-champagne-gold">$3,800 <span class="text-body-sm text-outline">USD</span></span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow justify-between">
+<ul class="space-y-2 mb-6 text-body-sm text-on-surface-variant">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-champagne-gold text-[16px]">check</span> <span data-i18n="card6-feat1">Navegación en yate privado de lujo</span></li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-champagne-gold text-[16px]">check</span> <span data-i18n="card6-feat2">Atardecer bioluminiscente exclusivo</span></li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-champagne-gold text-[16px]">check</span> <span data-i18n="card6-feat3">Maridaje de autor con chef privado</span></li>
+</ul>
+<button class="w-full bg-emerald-teal text-on-primary py-3 rounded-xl font-medium text-label-lg hover:bg-champagne-gold hover:text-jungle-obsidian transition-all shadow-md" data-i18n="btn-reservar" onclick="openBookingModal('Holbox Eco-Yacht Sunset', '$3,800 USD')">Reservar Experiencia</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Tailored Itinerary Section -->
+<section class="w-full py-16 bg-surface-container-low relative overflow-hidden">
+<div class="max-w-7xl mx-auto px-margin grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div>
+<span class="text-label-sm uppercase tracking-widest text-champagne-gold mb-2 block" data-i18n="tailored-subtitle">A la Medida</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-6" data-i18n="tailored-title">Personalización de Itinerarios a Medida</h2>
+<p class="font-body-md text-on-surface-variant mb-6 leading-relaxed" data-i18n="tailored-desc">
+          Cada alma viajera busca una sinfonía diferente. Nuestro equipo de concierge privado está a su completa disposición para diseñar experiencias totalmente a la carta: desde traslados en helicóptero y acceso privado fuera de horario a zonas arqueológicas, hasta retiros chamánicos personalizados.
+        </p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-3 text-body-md text-on-surface">
+<span class="material-symbols-outlined text-champagne-gold">auto_awesome</span> <span data-i18n="tailored-feat1">Concierge personal 24/7 disponible</span>
+</li>
+<li class="flex items-center gap-3 text-body-md text-on-surface">
+<span class="material-symbols-outlined text-champagne-gold">flight</span> <span data-i18n="tailored-feat2">Logística aérea y terrestre de alta gama</span>
+</li>
+<li class="flex items-center gap-3 text-body-md text-on-surface">
+<span class="material-symbols-outlined text-champagne-gold">verified</span> <span data-i18n="tailored-feat3">Acceso exclusivo y reservas privadas aseguradas</span>
+</li>
+</ul>
+<button class="bg-champagne-gold text-jungle-obsidian px-8 py-3.5 rounded-xl font-medium text-label-lg hover:opacity-90 transition-all shadow-lg" data-i18n="btn-concierge" onclick="openCustomModal()">Solicitar Concierge Privado</button>
+</div>
+<div class="relative h-[400px] w-full rounded-2xl overflow-hidden shadow-2xl bg-cover bg-center border border-champagne-gold/20" data-alt="An exclusive private luxury lounge setting in the Riviera Maya jungle with warm ambient lighting, fine champagne glasses, and personalized concierge planning materials on a mahogany table." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAT7hsokqywag822rJVPGgQ6PuvpiF8z-ssVabXmw5inYtANJep9bOmcYAGbqVFTMLuYend7caizeew-t-ViIPgYthv7v2LLASUBrscfOcoxCR4WVEGIlWmsbzKI3JPKPT2vld24F-NLnXihzIetSHiKJtxenqfQx110uKQ8Syv6ToL-_7i55NhA0IRw4yYL5gWJJLg8Z_yA20kg66cKTQMMo3FTrlto1ovKtGrewc')">
+</div>
+</div>
+</section>
+<!-- Booking Modal (Hidden by default) -->
+<div class="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm hidden" id="booking-modal">
+<div class="bg-surface-container border border-champagne-gold/30 rounded-2xl p-8 max-w-md w-full mx-4 relative shadow-2xl">
+<button class="absolute top-4 right-4 text-on-surface-variant hover:text-on-surface" onclick="closeBookingModal()">
+<span class="material-symbols-outlined">close</span>
+</button>
+<h3 class="font-headline-sm text-on-surface mb-2" data-i18n="modal-title-default" id="modal-title">Reservar Experiencia</h3>
+<p class="text-body-sm text-champagne-gold mb-6" id="modal-price">Precio: $0 USD</p>
+<form class="space-y-4" onsubmit="handleBookingSubmit(event)">
+<div>
+<label class="block text-label-sm text-on-surface-variant uppercase mb-1" data-i18n="form-name">Nombre Completo</label>
+<input class="w-full bg-source-cyan border border-outline-variant/30 rounded-xl px-4 py-2.5 text-on-surface focus:border-champagne-gold outline-none transition-colors" data-i18n-placeholder="form-name-placeholder" placeholder="Su nombre" required="" type="text"/>
+</div>
+<div>
+<label class="block text-label-sm text-on-surface-variant uppercase mb-1" data-i18n="form-email">Correo Electrónico</label>
+<input class="w-full bg-source-cyan border border-outline-variant/30 rounded-xl px-4 py-2.5 text-on-surface focus:border-champagne-gold outline-none transition-colors" placeholder="correo@ejemplo.com" required="" type="email"/>
+</div>
+<div>
+<label class="block text-label-sm text-on-surface-variant uppercase mb-1" data-i18n="form-date">Fecha Preferida</label>
+<input class="w-full bg-source-cyan border border-outline-variant/30 rounded-xl px-4 py-2.5 text-on-surface focus:border-champagne-gold outline-none transition-colors" required="" type="date"/>
+</div>
+<button class="w-full bg-champagne-gold text-jungle-obsidian py-3 rounded-xl font-medium text-label-lg hover:opacity-90 transition-all mt-4" data-i18n="form-submit" type="submit">Confirmar Solicitud VIP</button>
+</form>
+</div>
+</div>
+<script>
+    const translations = {
+      es: {
+        "nav-inicio": "Inicio",
+        "nav-paquetes": "Paquetes",
+        "nav-tours": "Tours Detallados",
+        "nav-promociones": "Promociones",
+        "nav-transportacion": "Transportación",
+        "nav-reservas": "Reservas",
+        "nav-contacto": "Contacto",
+        "hero-subtitle": "Exclusividad & Refinamiento",
+        "hero-title-1": "Colección Privada:",
+        "hero-title-2": "Paquetes de Tours Exclusivos",
+        "hero-desc": "Itinerarios diseñados con precisión milimétrica para sumergirte en los secretos más recónditos de la Riviera Maya, fusionando la opulencia contemporánea con la herencia ancestral maya.",
+        "filter-todos": "Todos",
+        "filter-cenotes": "Cenotes Ocultos",
+        "filter-arqueologia": "Arqueología Maya",
+        "filter-yate": "Expediciones en Yate",
+        "filter-ecolujo": "Eco-Lujo",
+        "filter-aventura": "Aventura",
+        "card1-badge": "VIP Privado",
+        "card1-time": "12 Horas",
+        "card1-title": "Chichén Itzá VIP Privado",
+        "card1-feat1": "Acceso anticipado exclusivo",
+        "card1-feat2": "Guía arqueólogo doctorado",
+        "card1-feat3": "Almuerzo gourmet y champagne",
+        "card2-badge": "Eco-Lujo",
+        "card2-time": "6 Horas",
+        "card2-title": "Expedición Cenotes & Snorkel",
+        "card2-feat1": "Cenotes cerrados exclusivos",
+        "card2-feat2": "Equipo de alta gama incluido",
+        "card2-feat3": "Fotógrafo submarino profesional",
+        "card3-badge": "Privado / Yate",
+        "card3-time": "8 Horas",
+        "card3-title": "Tulum & Catamarán Privado",
+        "card3-feat1": "Tour arqueológico con historiador",
+        "card3-feat2": "Catamarán de lujo privado",
+        "card3-feat3": "Chef a bordo & barra libre premium",
+        "card4-badge": "Eco-Lujo",
+        "card4-time": "7 Horas",
+        "card4-title": "Sian Ka'an Reserva de la Biosfera",
+        "card4-feat1": "Navegación en lancha privada",
+        "card4-feat2": "Avistamiento de fauna silvestre",
+        "card4-feat3": "Almuerzo maridaje en la reserva",
+        "card5-badge": "Aventura VIP",
+        "card5-time": "8 Horas",
+        "card5-title": "Cobá Ancestral & Cenote Sotén",
+        "card5-feat1": "Bicicletas privadas & guía experto",
+        "card5-feat2": "Rapel en cenote subterráneo",
+        "card5-feat3": "Cena maya privada bajo las estrellas",
+        "card6-badge": "Ultra Lujo",
+        "card6-time": "10 Horas",
+        "card6-title": "Holbox Eco-Yacht Sunset",
+        "card6-feat1": "Navegación en yate privado de lujo",
+        "card6-feat2": "Atardecer bioluminiscente exclusivo",
+        "card6-feat3": "Maridaje de autor con chef privado",
+        "btn-reservar": "Reservar Experiencia",
+        "tailored-subtitle": "A la Medida",
+        "tailored-title": "Personalización de Itinerarios a Medida",
+        "tailored-desc": "Cada alma viajera busca una sinfonía diferente. Nuestro equipo de concierge privado está a su completa disposición para diseñar experiencias totalmente a la carta: desde traslados en helicóptero y acceso privado fuera de horario a zonas arqueológicas, hasta retiros chamánicos personalizados.",
+        "tailored-feat1": "Concierge personal 24/7 disponible",
+        "tailored-feat2": "Logística aérea y terrestre de alta gama",
+        "tailored-feat3": "Acceso exclusivo y reservas privadas aseguradas",
+        "btn-concierge": "Solicitar Concierge Privado",
+        "modal-title-default": "Reservar Experiencia",
+        "modal-concierge-title": "Concierge Privado a Medida",
+        "modal-concierge-price": "Diseño de itinerario exclusivo",
+        "form-name": "Nombre Completo",
+        "form-name-placeholder": "Su nombre",
+        "form-email": "Correo Electrónico",
+        "form-date": "Fecha Preferida",
+        "form-submit": "Confirmar Solicitud VIP",
+        "footer-desc": "Exclusividad y refinamiento en el corazón de la Riviera Maya.",
+        "footer-priv": "Privacidad",
+        "footer-terms": "Términos",
+        "footer-legal": "Legal",
+        "footer-copy": "© 2024 Maya Lux Experiences. Todos los derechos reservados.",
+        "alert-success": "¡Solicitud recibida con éxito! Su concierge personal se pondrá en contacto en menos de 2 horas."
+      },
+      en: {
+        "nav-inicio": "Home",
+        "nav-paquetes": "Packages",
+        "nav-tours": "Detailed Tours",
+        "nav-promociones": "Promotions",
+        "nav-transportacion": "Transportation",
+        "nav-reservas": "Reservations",
+        "nav-contacto": "Contact",
+        "hero-subtitle": "Exclusivity & Refinement",
+        "hero-title-1": "Private Collection:",
+        "hero-title-2": "Exclusive Tour Packages",
+        "hero-desc": "Itineraries designed with millimeter precision to immerse you in the most hidden secrets of the Riviera Maya, fusing contemporary opulence with ancient Mayan heritage.",
+        "filter-todos": "All",
+        "filter-cenotes": "Hidden Cenotes",
+        "filter-arqueologia": "Mayan Archaeology",
+        "filter-yate": "Yacht Expeditions",
+        "filter-ecolujo": "Eco-Luxury",
+        "filter-aventura": "Adventure",
+        "card1-badge": "Private VIP",
+        "card1-time": "12 Hours",
+        "card1-title": "Chichén Itzá Private VIP",
+        "card1-feat1": "Exclusive early access",
+        "card1-feat2": "Ph.D. archaeologist guide",
+        "card1-feat3": "Gourmet lunch and champagne",
+        "card2-badge": "Eco-Luxury",
+        "card2-time": "6 Hours",
+        "card2-title": "Cenotes & Snorkel Expedition",
+        "card2-feat1": "Exclusive closed cenotes",
+        "card2-feat2": "High-end equipment included",
+        "card2-feat3": "Professional underwater photographer",
+        "card3-badge": "Private / Yacht",
+        "card3-time": "8 Hours",
+        "card3-title": "Tulum & Private Catamaran",
+        "card3-feat1": "Archaeological tour with historian",
+        "card3-feat2": "Private luxury catamaran",
+        "card3-feat3": "Onboard chef & premium open bar",
+        "card4-badge": "Eco-Luxury",
+        "card4-time": "7 Hours",
+        "card4-title": "Sian Ka'an Biosphere Reserve",
+        "card4-feat1": "Private boat navigation",
+        "card4-feat2": "Wildlife observation",
+        "card4-feat3": "Reserve pairing lunch",
+        "card5-badge": "VIP Adventure",
+        "card5-time": "8 Hours",
+        "card5-title": "Ancestral Cobá & Sotén Cenote",
+        "card5-feat1": "Private bicycles & expert guide",
+        "card5-feat2": "Underground cenote rappelling",
+        "card5-feat3": "Private Mayan dinner under the stars",
+        "card6-badge": "Ultra Luxury",
+        "card6-time": "10 Hours",
+        "card6-title": "Holbox Eco-Yacht Sunset",
+        "card6-feat1": "Private luxury yacht navigation",
+        "card6-feat2": "Exclusive bioluminescent sunset",
+        "card6-feat3": "Signature pairing with private chef",
+        "btn-reservar": "Book Experience",
+        "tailored-subtitle": "Tailored",
+        "tailored-title": "Custom Itinerary Personalization",
+        "tailored-desc": "Every traveler's soul seeks a different symphony. Our private concierge team is at your complete disposal to design entirely bespoke experiences: from helicopter transfers and after-hours private access to archaeological zones, to personalized shamanic retreats.",
+        "tailored-feat1": "24/7 personal concierge available",
+        "tailored-feat2": "High-end air and land logistics",
+        "tailored-feat3": "Exclusive access and secured private reservations",
+        "btn-concierge": "Request Private Concierge",
+        "modal-title-default": "Book Experience",
+        "modal-concierge-title": "Bespoke Private Concierge",
+        "modal-concierge-price": "Exclusive itinerary design",
+        "form-name": "Full Name",
+        "form-name-placeholder": "Your name",
+        "form-email": "Email Address",
+        "form-date": "Preferred Date",
+        "form-submit": "Confirm VIP Request",
+        "footer-desc": "Exclusivity and refinement in the heart of the Riviera Maya.",
+        "footer-priv": "Privacy",
+        "footer-terms": "Terms",
+        "footer-legal": "Legal",
+        "footer-copy": "© 2024 Maya Lux Experiences. All rights reserved.",
+        "alert-success": "Request received successfully! Your personal concierge will contact you in under 2 hours."
+      }
+    };
+
+    let currentLang = 'es';
+    let isConciergeModal = false;
+    let currentModalTitle = 'Reservar Experiencia';
+    let currentModalPrice = '$0 USD';
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      const btnEs = document.getElementById('btn-es');
+      const btnEn = document.getElementById('btn-en');
+
+      if (lang === 'es') {
+        btnEs.className = "px-2.5 py-1 rounded-full transition-all bg-champagne-gold text-jungle-obsidian";
+        btnEn.className = "px-2.5 py-1 rounded-full transition-all text-on-surface-variant hover:text-on-surface";
+      } else {
+        btnEn.className = "px-2.5 py-1 rounded-full transition-all bg-champagne-gold text-jungle-obsidian";
+        btnEs.className = "px-2.5 py-1 rounded-full transition-all text-on-surface-variant hover:text-on-surface";
+      }
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[lang][key]) {
+          el.innerText = translations[lang][key];
+        }
+      });
+
+      document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+        const key = el.getAttribute('data-i18n-placeholder');
+        if (translations[lang][key]) {
+          el.setAttribute('placeholder', translations[lang][key]);
+        }
+      });
+
+      // Update modal titles dynamically if open
+      if (isConciergeModal) {
+        document.getElementById('modal-title').innerText = translations[lang]['modal-concierge-title'];
+        document.getElementById('modal-price').innerText = translations[lang]['modal-concierge-price'];
+      }
+    }
+
+    function filterPackages(category) {
+      const buttons = document.querySelectorAll('.filter-btn');
+      buttons.forEach(btn => {
+        if (btn.dataset.filter === category) {
+          btn.classList.add('bg-champagne-gold', 'text-jungle-obsidian', 'font-medium', 'shadow-md');
+          btn.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+        } else {
+          btn.classList.remove('bg-champagne-gold', 'text-jungle-obsidian', 'font-medium', 'shadow-md');
+          btn.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+        }
+      });
+
+      const cards = document.querySelectorAll('.package-card');
+      cards.forEach(card => {
+        if (category === 'todos' || card.dataset.category === category) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    function openBookingModal(title, price) {
+      isConciergeModal = false;
+      document.getElementById('modal-title').innerText = title;
+      document.getElementById('modal-price').innerText = (currentLang === 'es' ? 'Tarifa estimada: ' : 'Estimated rate: ') + price;
+      document.getElementById('booking-modal').classList.remove('hidden');
+    }
+
+    function closeBookingModal() {
+      document.getElementById('booking-modal').classList.add('hidden');
+    }
+
+    function openCustomModal() {
+      isConciergeModal = true;
+      document.getElementById('modal-title').innerText = translations[currentLang]['modal-concierge-title'];
+      document.getElementById('modal-price').innerText = translations[currentLang]['modal-concierge-price'];
+      document.getElementById('booking-modal').classList.remove('hidden');
+    }
+
+    function handleBookingSubmit(event) {
+      event.preventDefault();
+      alert(translations[currentLang]['alert-success']);
+      closeBookingModal();
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-low py-space-lg"><div class="max-w-7xl mx-auto px-margin flex flex-col md:flex-row justify-between items-center gap-space-md"><div class="flex flex-col items-center md:items-start"><span class="font-headline-sm text-on-surface mb-2">Maya Lux Experiences</span><p class="text-body-sm text-on-surface-variant max-w-sm text-center md:text-left" data-i18n="footer-desc">Exclusividad y refinamiento en el corazón de la Riviera Maya.</p></div><div class="flex flex-wrap justify-center gap-space-md text-body-sm text-on-surface-variant"><a class="hover:text-on-surface transition-colors" data-i18n="footer-priv" href="#">Privacidad</a><a class="hover:text-on-surface transition-colors" data-i18n="footer-terms" href="#">Términos</a><a class="hover:text-on-surface transition-colors" data-i18n="footer-legal" href="#">Legal</a></div></div><div class="max-w-7xl mx-auto px-margin mt-space-md pt-space-md border-t border-outline-variant/20 text-center text-label-sm text-outline" data-i18n="footer-copy">© 2024 Maya Lux Experiences. Todos los derechos reservados.</div></footer></body></html>

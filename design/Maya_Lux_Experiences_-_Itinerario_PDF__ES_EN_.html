@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-secondary": "#3c2f00",
+          "on-secondary-container": "#342800",
+          "source-cyan": "#011C28",
+          "on-secondary-fixed-variant": "#574500",
+          "error": "#ffb4ab",
+          "surface-container": "#142225",
+          "tertiary-fixed-dim": "#f3bc87",
+          "outline": "#8a9295",
+          "on-tertiary": "#492901",
+          "on-surface-variant": "#c0c8cb",
+          "tertiary-fixed": "#ffdcbe",
+          "surface-container-high": "#1e2c2f",
+          "on-secondary-fixed": "#241a00",
+          "on-primary-container": "#87bbce",
+          "surface-container-highest": "#29373a",
+          "tertiary-container": "#623d13",
+          "primary-container": "#0f4c5c",
+          "on-tertiary-container": "#dda975",
+          "surface-tint": "#9acee1",
+          "on-tertiary-fixed": "#2c1600",
+          "secondary-container": "#af8d11",
+          "on-surface": "#d6e5e9",
+          "inverse-surface": "#d6e5e9",
+          "background": "#071518",
+          "surface-bright": "#2e3b3f",
+          "surface-container-lowest": "#031013",
+          "primary-fixed": "#b6ebfe",
+          "on-error-container": "#ffdad6",
+          "champagne-gold": "#d4af37",
+          "secondary-fixed": "#ffe088",
+          "surface-variant": "#29373a",
+          "surface-container-low": "#101e21",
+          "secondary-fixed-dim": "#e9c349",
+          "on-primary-fixed-variant": "#114d5d",
+          "outline-variant": "#40484b",
+          "error-container": "#93000a",
+          "on-background": "#d6e5e9",
+          "inverse-primary": "#306576",
+          "on-error": "#690005",
+          "inverse-on-surface": "#253336",
+          "source-gold": "#F5BE41",
+          "primary-fixed-dim": "#9acee1",
+          "emerald-teal": "#0f4c5c",
+          "secondary": "#e9c349",
+          "jungle-obsidian": "#0d1b1e",
+          "pure-white": "#FFFFFF",
+          "on-primary-fixed": "#001f28",
+          "tertiary": "#f3bc87",
+          "surface": "#071518",
+          "on-tertiary-fixed-variant": "#643e14",
+          "primary": "#9acee1",
+          "on-primary": "#003542",
+          "surface-dim": "#071518"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.125rem",
+          "lg": "0.25rem",
+          "xl": "0.5rem",
+          "full": "0.75rem"
+        },
+        "spacing": {
+          "space-md": "1.5rem",
+          "space-sm": "0.75rem",
+          "margin": "3rem",
+          "space-xl": "6rem",
+          "space-lg": "3rem",
+          "space-xs": "0.25rem",
+          "gutter": "2rem"
+        },
+        "fontFamily": {
+          "headline-lg-mobile": [
+            "Playfair Display"
+          ],
+          "body-sm": [
+            "Inter"
+          ],
+          "body-md": [
+            "Inter"
+          ],
+          "headline-lg": [
+            "Playfair Display"
+          ],
+          "headline-sm": [
+            "Playfair Display"
+          ],
+          "headline-xl": [
+            "Playfair Display"
+          ],
+          "body-lg": [
+            "Inter"
+          ],
+          "label-sm": [
+            "Inter"
+          ],
+          "label-lg": [
+            "Inter"
+          ],
+          "headline-xl-mobile": [
+            "Playfair Display"
+          ],
+          "label-md": [
+            "Inter"
+          ],
+          "headline-md": [
+            "Playfair Display"
+          ]
+        },
+        "fontSize": {
+          "headline-lg-mobile": [
+            "28px",
+            {
+              "lineHeight": "36px",
+              "fontWeight": "500"
+            }
+          ],
+          "body-sm": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "fontWeight": "400"
+            }
+          ],
+          "body-md": [
+            "16px",
+            {
+              "lineHeight": "24px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-lg": [
+            "40px",
+            {
+              "lineHeight": "48px",
+              "fontWeight": "500"
+            }
+          ],
+          "headline-sm": [
+            "24px",
+            {
+              "lineHeight": "32px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-xl": [
+            "56px",
+            {
+              "lineHeight": "64px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "600"
+            }
+          ],
+          "body-lg": [
+            "18px",
+            {
+              "lineHeight": "28px",
+              "fontWeight": "400"
+            }
+          ],
+          "label-sm": [
+            "10px",
+            {
+              "lineHeight": "14px",
+              "letterSpacing": "0.1em",
+              "fontWeight": "600"
+            }
+          ],
+          "label-lg": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "letterSpacing": "0.05em",
+              "fontWeight": "500"
+            }
+          ],
+          "headline-xl-mobile": [
+            "36px",
+            {
+              "lineHeight": "44px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "label-md": [
+            "12px",
+            {
+              "lineHeight": "16px",
+              "letterSpacing": "0.08em",
+              "fontWeight": "500"
+            }
+          ],
+          "headline-md": [
+            "32px",
+            {
+              "lineHeight": "40px",
+              "fontWeight": "500"
+            }
+          ]
+        }
+      },
+    },
+  }
+</script><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/></head><body class="bg-surface font-body-md text-on-surface"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-7xl mx-auto px-margin flex items-center justify-between"><div class="flex items-center gap-4"><img alt="maya_lux_experiences_logo.png" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAePKV68VUjbs0fsO2ow2d5W_82ubYX7S18lNR_C75XzF8ehnegHBsopcscLQ7GuNywOUnh7x58WVxPJy7_hJLn1vIhwaW4Z5O3pkB3A1R3TW15Mh3F2E_rn3i3svWaqy2QdjQ2YzqK-aF5r7NjxpupGzPaEmSS-yuEdSEA5vyFT5bUlaJ2J1xTsJ47oSzUPCjb7yJPrUEgUl0M3g4wZUVvDMNjVS4Gfkvv4ieyHLxD_nZKZSkkxz4LvQ"/><span class="font-headline-sm tracking-widest uppercase text-on-surface font-semibold">Maya Lux</span></div><nav class="hidden lg:flex items-center gap-space-md" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg"><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-en="Home" data-es="Inicio" data-path="inicio" href="#">Inicio</a><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-en="Packages" data-es="Paquetes" data-path="paquetes" href="#">Paquetes</a><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-en="Promotions" data-es="Promociones" data-path="promociones" href="#">Promociones</a><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-en="Transportation" data-es="Transportación" data-path="transportacion" href="#">Transportación</a><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-en="Reservations" data-es="Reservas" data-path="reservas" href="#">Reservas</a><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-en="PDF Itinerary" data-es="Itinerario PDF" data-path="itinerario-pdf" href="#">Itinerario PDF</a><a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-en="Contact" data-es="Contacto" data-path="contacto" href="#">Contacto</a></nav><div class="flex items-center gap-space-sm"><a class="hidden sm:flex items-center gap-2 bg-emerald-teal text-on-primary px-4 py-2 rounded-xl text-label-lg hover:bg-opacity-90 transition-all" href="https://wa.me/" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">chat</span>WhatsApp</a><!-- Language Toggle Switch -->
+<div class="flex items-center bg-surface-container-high rounded-xl p-0.5 border border-outline-variant/30 text-label-md">
+<button class="px-2.5 py-1.5 rounded-lg bg-champagne-gold text-jungle-obsidian font-semibold transition-all" id="lang-es" onclick="setLanguage('es')">ES</button>
+<button class="px-2.5 py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface transition-all" id="lang-en" onclick="setLanguage('en')">EN</button>
+</div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface"><div class="flex flex-col w-full min-h-screen bg-surface text-on-surface pb-space-xl">
+<!-- Top Action Bar -->
+<div class="max-w-4xl mx-auto w-full px-margin pt-space-md pb-space-sm flex flex-wrap items-center justify-between gap-4">
+<div class="flex items-center gap-2">
+<span class="text-label-md text-champagne-gold uppercase" data-en="Folio #MLX-88429" data-es="Folio #MLX-88429">Folio #MLX-88429</span>
+<span class="text-outline">•</span>
+<span class="text-body-sm text-on-surface-variant" data-en="Official Itinerary Document" data-es="Documento Oficial de Itinerario">Documento Oficial de Itinerario</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="flex items-center gap-2 bg-surface-container-high text-on-surface px-4 py-2 rounded-xl text-label-lg hover:bg-surface-bright transition-all" onclick="window.print()">
+<span class="material-symbols-outlined text-[18px]">print</span>
+<span data-en="Print" data-es="Imprimir">Imprimir</span>
+</button>
+<button class="flex items-center gap-2 bg-champagne-gold text-jungle-obsidian px-4 py-2 rounded-xl text-label-lg font-semibold hover:bg-opacity-90 transition-all" onclick="alert(currentLang === 'en' ? 'Downloading official PDF...' : 'Descargando PDF oficial...')">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span data-en="Download PDF" data-es="Descargar PDF">Descargar PDF</span>
+</button>
+<button class="flex items-center gap-2 bg-surface-container-high text-on-surface px-4 py-2 rounded-xl text-label-lg hover:bg-surface-bright transition-all" onclick="alert(currentLang === 'en' ? 'Link copied to clipboard' : 'Enlace copiado al portapapeles')">
+<span class="material-symbols-outlined text-[18px]">share</span>
+<span data-en="Share" data-es="Compartir">Compartir</span>
+</button>
+</div>
+</div>
+<!-- PDF Document Wrapper -->
+<div class="max-w-4xl mx-auto w-full px-margin">
+<div class="relative bg-surface-container-lowest shadow-2xl rounded-xl overflow-hidden p-space-lg md:p-space-xl" style="box-shadow: 0 0 50px rgba(0,0,0,0.8);">
+<!-- Subtle Golden Border Frame -->
+<div class="absolute inset-2 border border-champagne-gold/20 rounded-lg pointer-events-none"></div>
+<div class="absolute inset-3 border border-champagne-gold/10 rounded-lg pointer-events-none"></div>
+<!-- PDF Header -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center pb-space-lg border-b border-outline-variant/20 gap-space-md">
+<div class="flex items-center gap-4">
+<div class="w-14 h-14 rounded-full bg-primary-container flex items-center justify-center border border-champagne-gold/40">
+<span class="material-symbols-outlined text-champagne-gold text-[28px]">diamond</span>
+</div>
+<div>
+<h1 class="font-headline-lg text-pure-white" data-en="Maya Lux Experiences" data-es="Maya Lux Experiences">Maya Lux Experiences</h1>
+<p class="text-label-sm text-champagne-gold uppercase tracking-widest" data-en="Exclusive Itinerary &amp; Private Concierge" data-es="Itinerario Exclusivo &amp; Concierge Privado">Itinerario Exclusivo &amp; Concierge Privado</p>
+</div>
+</div>
+<div class="text-right flex flex-col items-start md:items-end">
+<span class="text-headline-sm text-pure-white font-headline-md">#MLX-88429</span>
+<span class="text-body-sm text-on-surface-variant" data-en="Issued: October 24, 2024" data-es="Emitido: 24 de Octubre, 2024">Emitido: 24 de Octubre, 2024</span>
+<span class="inline-block mt-1 px-3 py-1 bg-emerald-teal/40 text-primary-fixed rounded-full text-label-sm border border-champagne-gold/30" data-en="Confirmed &amp; Guaranteed" data-es="Confirmado &amp; Garantizado">Confirmado &amp; Garantizado</span>
+</div>
+</div>
+<!-- Traveler & Concierge Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md py-space-md border-b border-outline-variant/20">
+<div class="bg-surface-container-low p-space-md rounded-xl border border-champagne-gold/10">
+<span class="text-label-sm text-champagne-gold uppercase tracking-wider block mb-1" data-en="Reservation Holder" data-es="Titular de la Reserva">Titular de la Reserva</span>
+<h3 class="font-headline-sm text-pure-white text-lg">Alejandro Sterling</h3>
+<p class="text-body-sm text-on-surface-variant mt-1" data-en="Guests: 2 Adults • Lagoon Suite Room" data-es="Pasajeros: 2 Adultos • Habitación Suite Laguna">Pasajeros: 2 Adultos • Habitación Suite Laguna</p>
+<p class="text-body-sm text-on-surface-variant" data-en="Contact: a.sterling@lux-domain.com" data-es="Contacto: a.sterling@lux-domain.com">Contacto: a.sterling@lux-domain.com</p>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl border border-champagne-gold/10">
+<span class="text-label-sm text-champagne-gold uppercase tracking-wider block mb-1" data-en="Assigned Concierge" data-es="Concierge Asignado">Concierge Asignado</span>
+<h3 class="font-headline-sm text-pure-white text-lg">Rodrigo M.</h3>
+<p class="text-body-sm text-on-surface-variant mt-1" data-en="VIP Direct Line: +52 (984) 555-LUX1" data-es="Línea Directa VIP: +52 (984) 555-LUX1">Línea Directa VIP: +52 (984) 555-LUX1</p>
+<p class="text-body-sm text-on-surface-variant" data-en="Availability: 24/7 Personalized Assistance" data-es="Disponibilidad: 24/7 Asistencia Personalizada">Disponibilidad: 24/7 Asistencia Personalizada</p>
+</div>
+</div>
+<!-- Chronological Itinerary Section -->
+<div class="py-space-lg">
+<div class="mb-space-md">
+<span class="text-label-sm text-champagne-gold uppercase tracking-widest block mb-1" data-en="Experience Schedule" data-es="Cronograma de Experiencias">Cronograma de Experiencias</span>
+<h2 class="font-headline-md text-pure-white" data-en="Detailed Day-by-Day Itinerary" data-es="Itinerario Detallado Día por Día">Itinerario Detallado Día por Día</h2>
+</div>
+<div class="space-y-space-lg">
+<!-- Day 1 -->
+<div class="relative pl-6 md:pl-8 border-l-2 border-champagne-gold/40">
+<div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-champagne-gold"></div>
+<span class="text-label-sm text-champagne-gold uppercase font-semibold" data-en="Day 01 • Arrival &amp; Lodging" data-es="Día 01 • Llegada &amp; Hospedaje">Día 01 • Llegada &amp; Hospedaje</span>
+<h3 class="font-headline-sm text-pure-white text-xl mt-1" data-en="Arrival and VIP Transfer Rosewood Mayakoba" data-es="Llegada y Traslado VIP Rosewood Mayakoba">Llegada y Traslado VIP Rosewood Mayakoba</h3>
+<p class="text-body-md text-on-surface-variant mt-2" data-en="Private reception upon arrival at Cancun International Airport by our executive team. Immediate boarding in a Suburban Premier unit with welcome amenities. Direct transfer to the ultra-luxury Rosewood Mayakoba resort with preferential check-in in a lagoon-front suite. Free afternoon to enjoy the exclusive spa services." data-es="Recepción privada a su llegada al Aeropuerto Internacional de Cancún por nuestro equipo ejecutivo. Abordaje inmediato en unidad Suburban Premier con amenidades de bienvenida. Traslado directo al resort ultra-lujo Rosewood Mayakoba con check-in preferencial en suite sobre la laguna. Tarde libre para disfrutar de los servicios exclusivos del spa.">
+              Recepción privada a su llegada al Aeropuerto Internacional de Cancún por nuestro equipo ejecutivo. Abordaje inmediato en unidad Suburban Premier con amenidades de bienvenida. Traslado directo al resort ultra-lujo Rosewood Mayakoba con check-in preferencial en suite sobre la laguna. Tarde libre para disfrutar de los servicios exclusivos del spa.
+            </p>
+<div class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="h-40 bg-cover bg-center rounded-lg border border-champagne-gold/20" data-alt="Luxurious suite interior at Rosewood Mayakoba overlooking tranquil lagoon waters at sunset, warm cinematic lighting, high-end resort aesthetics, dark obsidian and champagne gold tones." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBqJylvSOHaRCtt2tPRuTb-77LsjMGk4uACMnksXvhKqyUxnn1il5ly18G--vPH318bMZGLybnpNPTfMT5ZQufGVVx4izahyTjZJBcWtD4jADZJE0-E4_YhSZxIyZb8JSSWP5E0C9mRV63ziE44CjgVWYdEHmfS_Sr4iYFQuP3WDGJKT0t7Q269uG0kcYuh3O_oHxUttHBc28vcK3ZPr_69UQPIW8dyUu1aH-4hBm4')"></div>
+<div class="flex flex-col justify-center bg-surface-container p-4 rounded-lg">
+<span class="text-label-sm text-champagne-gold uppercase" data-en="Day Highlights" data-es="Destacados del Día">Destacados del Día</span>
+<ul class="text-body-sm text-on-surface-variant mt-2 space-y-1">
+<li data-en="• Level 3 armored private transport" data-es="• Transporte privado blindado nivel 3">• Transporte privado blindado nivel 3</li>
+<li data-en="• Welcome cocktail with Krug champagne" data-es="• Coctel de bienvenida con champaña Krug">• Coctel de bienvenida con champaña Krug</li>
+<li data-en="• Private dinner at Zapote restaurant" data-es="• Cena privada en el restaurante Zapote">• Cena privada en el restaurante Zapote</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Day 2 -->
+<div class="relative pl-6 md:pl-8 border-l-2 border-champagne-gold/40">
+<div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-champagne-gold"></div>
+<span class="text-label-sm text-champagne-gold uppercase font-semibold" data-en="Day 02 • Archaeology &amp; Privacy" data-es="Día 02 • Arqueología &amp; Privacidad">Día 02 • Arqueología &amp; Privacidad</span>
+<h3 class="font-headline-sm text-pure-white text-xl mt-1" data-en="Chichén Itzá VIP Experience &amp; Private Cenotes" data-es="Chichén Itzá VIP Experience &amp; Cenotes Privados">Chichén Itzá VIP Experience &amp; Cenotes Privados</h3>
+<p class="text-body-md text-on-surface-variant mt-2" data-en="Morning departure by private helicopter to the Chichén Itzá archaeological site. Exclusive early access before general public opening, accompanied by a specialist INAH archaeologist. Afterwards, a private gourmet high-end Yucatecan lunch at a restored 18th-century colonial hacienda, followed by an afternoon of swimming in a private cenote closed exclusively for you." data-es="Partida matutina en helicóptero privado hacia la zona arqueológica de Chichén Itzá. Acceso anticipado exclusivo antes de la apertura al público general, acompañado por un arqueólogo especialista del INAH. Posteriormente, almuerzo gourmet privado de alta cocina yucateca en una hacienda colonial restaurada del siglo XVIII, seguido de una tarde de nado en cenote privado cerrado exclusivamente para ustedes.">
+              Partida matutina en helicóptero privado hacia la zona arqueológica de Chichén Itzá. Acceso anticipado exclusivo antes de la apertura al público general, acompañado por un arqueólogo especialista del INAH. Posteriormente, almuerzo gourmet privado de alta cocina yucateca en una hacienda colonial restaurada del siglo XVIII, seguido de una tarde de nado en cenote privado cerrado exclusivamente para ustedes.
+            </p>
+<div class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="h-40 bg-cover bg-center rounded-lg border border-champagne-gold/20" data-alt="Majestic Mayan pyramid of Chichén Itzá bathed in early morning golden hour light, surrounded by lush green jungle canopy, cinematic composition, dark and opulent luxury vibe." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD2uXO6IfMkCnHjZEBWO9mh6vPz91ZQoqeViGVmn3m90tSB4V-xHH01fC_IqsN0U2F2SdVCiBOj1mAHYfNJH-FVU6_ZXgyqdGgCBVHqlA-4UkVeD7aEkOUlnX3K8u9VTaF9D8mqX2dKcQLUC9_-RS7N_hF-YMYr7wWFdH9GKB_MmdYEK2D7UuY8q4bGPlshIII2R-oEHNY4YHnGenFOOXff7nbl40ZdS0iH0nosczU')"></div>
+<div class="flex flex-col justify-center bg-surface-container p-4 rounded-lg">
+<span class="text-label-sm text-champagne-gold uppercase" data-en="Day Highlights" data-es="Destacados del Día">Destacados del Día</span>
+<ul class="text-body-sm text-on-surface-variant mt-2 space-y-1">
+<li data-en="• Scenic helicopter flight" data-es="• Vuelo panorámico en helicóptero">• Vuelo panorámico en helicóptero</li>
+<li data-en="• Dedicated private archaeologist" data-es="• Arqueólogo privado dedicado">• Arqueólogo privado dedicado</li>
+<li data-en="• VIP access to virgin underground cenote" data-es="• Acceso VIP a cenote subterráneo virgen">• Acceso VIP a cenote subterráneo virgen</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Day 3 -->
+<div class="relative pl-6 md:pl-8 border-l-2 border-champagne-gold/40">
+<div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-champagne-gold"></div>
+<span class="text-label-sm text-champagne-gold uppercase font-semibold" data-en="Day 03 • Conclusion" data-es="Día 03 • Conclusión">Día 03 • Conclusión</span>
+<h3 class="font-headline-sm text-pure-white text-xl mt-1" data-en="Farewell and Airport Transportation" data-es="Despedida y Transportación al Aeropuerto">Despedida y Transportación al Aeropuerto</h3>
+<p class="text-body-md text-on-surface-variant mt-2" data-en="Gourmet à la carte breakfast on your suite terrace. Free time for last-minute shopping at the Mayakoba complex or relaxation by the infinity pool. Express check-out managed by your concierge Rodrigo M. and luxury private transfer to the Cancun Airport with personalized assistance at airline VIP counters." data-es="Desayuno gourmet a la carta en la terraza de su suite. Tiempo libre para últimas compras en el complejo Mayakoba o relajación junto a la alberca infinita. Check-out express gestionado por su concierge Rodrigo M. y traslado privado de lujo hacia el Aeropuerto de Cancún con asistencia personalizada en mostradores VIP de aerolínea.">
+              Desayuno gourmet a la carta en la terraza de su suite. Tiempo libre para últimas compras en el complejo Mayakoba o relajación junto a la alberca infinita. Check-out express gestionado por su concierge Rodrigo M. y traslado privado de lujo hacia el Aeropuerto de Cancún con asistencia personalizada en mostradores VIP de aerolínea.
+            </p>
+</div>
+</div>
+</div>
+<!-- Boarding & Policies Section -->
+<div class="py-space-md border-t border-outline-variant/20 grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div>
+<h4 class="font-headline-sm text-pure-white text-base mb-2" data-en="Boarding Instructions" data-es="Instrucciones de Abordaje">Instrucciones de Abordaje</h4>
+<p class="text-body-sm text-on-surface-variant" data-en="Please keep this digital or printed document handy. Your private driver will be waiting for you at designated points carrying an official badge with the Maya Lux Experiences logo and your last name." data-es="Por favor mantenga este documento digital o impreso a la mano. Su chofer privado estará esperándolo en los puntos designados portando un distintivo oficial con el logotipo de Maya Lux Experiences y su apellido.">
+            Por favor mantenga este documento digital o impreso a la mano. Su chofer privado estará esperándolo en los puntos designados portando un distintivo oficial con el logotipo de Maya Lux Experiences y su apellido.
+          </p>
+</div>
+<div>
+<h4 class="font-headline-sm text-pure-white text-base mb-2" data-en="Exclusivity Policies" data-es="Políticas de Exclusividad">Políticas de Exclusividad</h4>
+<p class="text-body-sm text-on-surface-variant" data-en="All experiences are secured with maximum discretion protocols and schedule flexibility. Last-minute modifications can be requested directly to your assigned concierge." data-es="Todas las experiencias están aseguradas con protocolos de máxima discreción y flexibilidad horaria. Modificaciones de última hora pueden ser solicitadas directamente a su concierge asignado.">
+            Todas las experiencias están aseguradas con protocolos de máxima discreción y flexibilidad horaria. Modificaciones de última hora pueden ser solicitadas directamente a su concierge asignado.
+          </p>
+</div>
+</div>
+<!-- Financial Summary Box -->
+<div class="mt-space-md bg-surface-container-low p-space-md rounded-xl border border-champagne-gold/20 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+<div>
+<span class="text-label-sm text-champagne-gold uppercase tracking-wider block" data-en="Financial Summary" data-es="Resumen Financiero">Resumen Financiero</span>
+<h4 class="font-headline-sm text-pure-white text-lg mt-1" data-en="All-Inclusive Luxury Service — Paid in Full" data-es="Servicio Todo Incluido de Lujo — Pagado en Totalidad">Servicio Todo Incluido de Lujo — Pagado en Totalidad</h4>
+<p class="text-body-sm text-on-surface-variant" data-en="Includes lodging, air/ground transfers, private experiences and assistance." data-es="Incluye hospedaje, traslados aéreos/terrestres, experiencias privadas y asistencias.">Incluye hospedaje, traslados aéreos/terrestres, experiencias privadas y asistencias.</p>
+</div>
+<div class="text-right">
+<span class="text-body-sm text-on-surface-variant block" data-en="Guaranteed Total" data-es="Total Garantizado">Total Garantizado</span>
+<span class="font-headline-md text-champagne-gold text-2xl">$14,850 USD</span>
+</div>
+</div>
+<!-- PDF Footer / Signature -->
+<div class="mt-space-lg pt-space-md border-t border-outline-variant/20 flex flex-col md:flex-row justify-between items-center text-center md:text-left gap-4">
+<div>
+<p class="text-label-sm text-outline uppercase" data-en="Maya Lux Experiences • Riviera Maya, Mexico" data-es="Maya Lux Experiences • Riviera Maya, México">Maya Lux Experiences • Riviera Maya, México</p>
+<p class="text-body-sm text-on-surface-variant" data-en="www.mayaluxexperiences.com • Global Concierge" data-es="www.mayaluxexperiences.com • Concierge Global">www.mayaluxexperiences.com • Concierge Global</p>
+</div>
+<div class="flex flex-col items-center">
+<div class="font-headline-md text-champagne-gold text-xl italic" style="font-family: 'Playfair Display', serif;">Rodrigo M.</div>
+<span class="text-label-sm text-on-surface-variant uppercase tracking-wider border-t border-champagne-gold/40 pt-1 mt-1" data-en="Authorized Concierge Signature" data-es="Firma Autorizada Concierge">Firma Autorizada Concierge</span>
+</div>
+</div>
+</div>
+</div>
+</div></main><footer class="w-full bg-surface-container-low py-space-lg"><div class="max-w-7xl mx-auto px-margin flex flex-col md:flex-row justify-between items-center gap-space-md"><div class="flex flex-col items-center md:items-start"><span class="font-headline-sm text-on-surface mb-2" data-en="Maya Lux Experiences" data-es="Maya Lux Experiences">Maya Lux Experiences</span><p class="text-body-sm text-on-surface-variant max-w-sm text-center md:text-left" data-en="Exclusivity and refinement in the heart of the Riviera Maya." data-es="Exclusividad y refinamiento en el corazón de la Riviera Maya.">Exclusividad y refinamiento en el corazón de la Riviera Maya.</p></div><div class="flex flex-wrap justify-center gap-space-md text-body-sm text-on-surface-variant"><a class="hover:text-on-surface transition-colors" data-en="Privacy" data-es="Privacidad" href="#">Privacidad</a><a class="hover:text-on-surface transition-colors" data-en="Terms" data-es="Términos" href="#">Términos</a><a class="hover:text-on-surface transition-colors" data-en="Legal" data-es="Legal" href="#">Legal</a></div></div><div class="max-w-7xl mx-auto px-margin mt-space-md pt-space-md border-t border-outline-variant/20 text-center text-label-sm text-outline" data-en="© 2024 Maya Lux Experiences. All rights reserved." data-es="© 2024 Maya Lux Experiences. Todos los derechos reservados.">© 2024 Maya Lux Experiences. Todos los derechos reservados.</div></footer>
+<script>
+  let currentLang = 'es';
+  function setLanguage(lang) {
+    currentLang = lang;
+    document.documentElement.lang = lang;
+    
+    // Update active button styling
+    const btnEs = document.getElementById('lang-es');
+    const btnEn = document.getElementById('lang-en');
+    if (lang === 'es') {
+      btnEs.className = "px-2.5 py-1.5 rounded-lg bg-champagne-gold text-jungle-obsidian font-semibold transition-all";
+      btnEn.className = "px-2.5 py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface transition-all";
+    } else {
+      btnEn.className = "px-2.5 py-1.5 rounded-lg bg-champagne-gold text-jungle-obsidian font-semibold transition-all";
+      btnEs.className = "px-2.5 py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface transition-all";
+    }
+
+    // Toggle elements with data-en / data-es attributes
+    const elements = document.querySelectorAll('[data-en][data-es]');
+    elements.forEach(el => {
+      const text = el.getAttribute(`data-${lang}`);
+      if (text) {
+        if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+          el.placeholder = text;
+        } else {
+          el.textContent = text;
+        }
+      }
+    });
+  }
+</script>
+</body></html>

@@ -1,0 +1,8 @@
+{
+  "name": "Maya Lux Experiences",
+  "description": "pagina dedicada a la reservacion de tours en la riviera maya",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

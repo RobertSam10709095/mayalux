@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface: #071518;
+  --color-surface-dim: #071518;
+  --color-surface-container-lowest: #031013;
+  --color-surface-container-low: #101e21;
+  --color-surface-container: #142225;
+  --color-surface-container-high: #1e2c2f;
+  --color-surface-container-highest: #29373a;
+  --color-surface-bright: #2e3b3f;
+  --color-source-cyan: #011C28;
+  --color-jungle-obsidian: #0d1b1e;
+  --color-emerald-teal: #0f4c5c;
+  --color-primary-container: #0f4c5c;
+  --color-on-primary-container: #87bbce;
+  --color-primary: #9acee1;
+  --color-on-primary: #003542;
+  --color-primary-fixed: #b6ebfe;
+  --color-champagne-gold: #d4af37;
+  --color-secondary: #e9c349;
+  --color-on-secondary: #3c2f00;
+  --color-on-secondary-fixed: #241a00;
+  --color-secondary-container: #af8d11;
+  --color-tertiary: #f3bc87;
+  --color-on-surface: #d6e5e9;
+  --color-on-surface-variant: #c0c8cb;
+  --color-outline: #8a9295;
+  --color-outline-variant: #40484b;
+  --color-pure-white: #ffffff;
+  --color-error: #ffb4ab;
+  --color-error-container: #93000a;
+
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #071518;
+    color: #d6e5e9;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    overscroll-behavior: none;
+    background-color: #071518;
+    color: #d6e5e9;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  header,
+  footer,
+  nav.mobile-bottom-nav,
+  .no-print {
+    display: none !important;
+  }
+  body,
+  main {
+    background: #071518 !important;
+    color: #d6e5e9 !important;
+    padding-top: 0 !important;
+    margin: 0 !important;
+  }
+}
